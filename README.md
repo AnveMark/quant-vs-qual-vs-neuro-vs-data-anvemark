@@ -1,4 +1,4 @@
-# 🔍 Quant vs Qual vs Neuro vs Data — When to Use Which?
+# 🔍 Quant vs Qual vs Neuro vs Data - When to Use Which?
 
 ### A Scientific Decision Matrix for Evidence-Based Consumer Insight
 
